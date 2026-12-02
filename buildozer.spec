@@ -11,6 +11,8 @@ icon.filename = %(source.dir)s/icon.png
 orientation = portrait
 fullscreen = 0
 android.permissions = INTERNET
+android.api = 35
+android.minapi = 21
 android.archs = arm64-v8a, armeabi-v7a
 android.allow_backup = True
 
